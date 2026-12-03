@@ -1,0 +1,21 @@
+sheet,class,file,dataset_file
+1,crater,01_crater.png,ESP_011425_1775_RED-0064.jpg
+2,crater,02_crater.png,ESP_034557_1510_RED-0497-fv.jpg
+3,crater,03_crater.png,ESP_028196_1840_RED-0506-fv.jpg
+4,crater,04_crater.png,ESP_016607_2080_RED-0022-fv.jpg
+5,crater,05_crater.png,ESP_029782_2075_RED-0606-r90.jpg
+6,crater,06_crater.png,ESP_016151_1445_RED-0173.jpg
+7,crater,07_crater.png,ESP_029782_2075_RED-0727-r180.jpg
+8,crater,08_crater.png,ESP_029782_2075_RED-0789-r270.jpg
+9,crater,09_crater.png,ESP_026472_1410_RED-0243-fv.jpg
+10,crater,10_crater.png,PSP_002776_2025_RED-0073-fv.jpg
+11,bright dune,11_bright_dune.png,ESP_016631_2535_RED-0019-r180.jpg
+12,bright dune,12_bright_dune.png,ESP_016631_2535_RED-0020.jpg
+13,bright dune,13_bright_dune.png,ESP_016631_2535_RED-0119-r270.jpg
+14,bright dune,14_bright_dune.png,ESP_016683_2535_RED-0031.jpg
+15,bright dune,15_bright_dune.png,ESP_016631_2535_RED-0025-r270.jpg
+16,other,16_other.png,ESP_012494_2050_RED-0145-fh.jpg
+17,slope streak,17_slope_streak.png,ESP_016781_2055_RED-0010-r270.jpg
+18,dark dune,18_dark_dune.png,ESP_019559_1390_RED-0698-r90.jpg
+19,spider,19_spider.png,ESP_049651_1050_RED-0043.jpg
+20,swiss cheese,20_swiss_cheese.png,ESP_012810_0925_RED-0095-fv.jpg

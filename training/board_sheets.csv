@@ -1,0 +1,20 @@
+sheet,class,dataset_file,source
+A1,dark dune,PSP_002455_1320_RED-0078-r270.jpg,matched to dataset
+A2,crater,ESP_034557_1510_RED-0097-r270.jpg,matched to dataset
+A3,impact ejecta,ESP_019011_2245_RED-0552-r180.jpg,matched to dataset
+A4,crater,ESP_016730_1960_RED-0613-r180.jpg,matched to dataset
+A5,bright dune,ESP_016758_2570_RED-0027-r180.jpg,matched to dataset
+A6,crater,ESP_011881_1585_RED-0068-r90.jpg,matched to dataset
+A7,dark dune,ESP_018321_2565_RED-0034-r270.jpg,matched to dataset
+B1,spider,,guessed by eye
+B2,crater,,guessed by eye
+B3,swiss cheese,ESP_012810_0925_RED-0142-fv.jpg,matched to dataset
+B4,crater,ESP_026472_1410_RED-0080-brt.jpg,matched to dataset
+B5,crater,ESP_013161_1715_RED-0057-r180.jpg,matched to dataset
+B6,crater,PSP_008965_1510_RED-0561-fv.jpg,matched to dataset
+B7,spider,PSP_003470_0930_RED-0110-r180.jpg,matched to dataset
+C1,swiss cheese,,guessed by eye
+C2,slope streak,ESP_012971_2015_RED-0154-fh.jpg,matched to dataset
+C3,slope streak,ESP_011289_1950_RED-0235-r180.jpg,matched to dataset
+C4,bright dune,ESP_016683_2535_RED-0054-r270.jpg,matched to dataset
+C5,impact ejecta,ESP_013161_1715_RED-0058-fh.jpg,matched to dataset
