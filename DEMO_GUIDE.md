@@ -401,7 +401,7 @@ commands also accept `--config path/to/config.toml` **before** the command name.
 | `--crop 0.2` | Square size |
 | `--step 2` | Degrees per key press |
 | `--log data/live.csv` | Save predictions with pan/tilt |
-| `--hef models/mars_landmark.hef` | Model file |
+| `--hef models/mars_landmark.hef` | Use the original model instead of the retrained default (`models/mars_landmark_v3.hef`) |
 | `--no-preview` / `--port 8001` | Browser live view off / on another port |
 
 ### Board scan

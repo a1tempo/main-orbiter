@@ -52,7 +52,7 @@ class CameraConfig:
 
 @dataclass
 class ModelConfig:
-    hef_path: str = "models/mars_landmark.hef"  # compiled Hailo model (mars-landmark-classification)
+    hef_path: str = "models/mars_landmark_v3.hef"  # compiled Hailo model, retrained on printed sheets
     crop: float = 1.0          # fraction of the frame's short side to classify (centered)
     smooth_frames: int = 5     # average predictions over N frames to steady the label
     min_confidence: float = 0.0  # below this, show "uncertain" (0-1)
