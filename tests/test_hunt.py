@@ -18,7 +18,7 @@ from pantilt import Config, PanTilt, PCA9685
 from pantilt.board_scan import save_corners, save_step
 from pantilt.classify import CLASS_NAMES
 from pantilt.cli import build_parser
-from pantilt.hunt import View, find_poses, pick_candidates, Candidate, windows
+from pantilt.hunt import View, _refine, find_poses, pick_candidates, Candidate, windows
 
 PPD = 17.0
 CRATER = (97.0, 85.0)  # where on the board (pan, tilt) the crater is
@@ -170,6 +170,40 @@ def test_nms_keeps_strongest_and_spreads_out():
     kept = pick_candidates(c, 2.0, 10)
     assert [k.find_p for k in kept] == [0.9, 0.4]
     assert len(pick_candidates(c, 2.0, 1)) == 1
+
+
+def test_nms_breaks_ties_towards_the_middle_of_the_patch():
+    c = [Candidate(90 + i, 90 + j, 1.0, 0, 0, 0) for j in (-1, 0, 1) for i in (-1, 0, 1)]
+    best = pick_candidates(c, 1.2, 10)[0]
+    assert (best.pan, best.tilt) == (90, 90)
+
+
+def refine_on(monkeypatch, score, start, **kw):
+    """_refine on a made-up score map: score(x, y) -> crater probability."""
+    import pantilt.hunt as hunt
+
+    monkeypatch.setattr(hunt, "score_windows", lambda frames, xy, side, clf: [
+        np.array([1 - score(*p), score(*p)], dtype=np.float32) for p in xy])
+    step = {"frame": [1280, 720], "pan_vec": [-PPD, 0], "tilt_vec": [0, PPD]}
+    view = View(step, 1280, 720, 97, 86)
+    return _refine([None], view, BOARD, 144, None, 1, *start, **kw)
+
+
+def test_refine_centres_the_crater_when_many_squares_tie(monkeypatch):
+    # Every square holding the whole crater at (660, 375) scores 1.00.
+    sure = lambda x, y: 1.0 if abs(x - 660) <= 50 and abs(y - 375) <= 50 else 0.0  # noqa: E731
+    (x, y), p = refine_on(monkeypatch, sure, (640, 360))
+    assert p[1] == 1.0
+    assert math.hypot(x - 660, y - 375) <= 144 / 4
+
+
+def test_refine_does_not_slide_to_a_stronger_neighbour(monkeypatch):
+    def score(x, y):
+        faint = 0.7 * math.exp(-math.hypot(x - 645, y - 355) ** 2 / 800)
+        return max(faint, 1.0 if abs(x - 640) <= 60 and y >= 415 else 0.0)
+
+    (x, y), p = refine_on(monkeypatch, score, (640, 360), near=(640, 360), reach=0.35 * 144)
+    assert y < 400 and 0.6 < p[1] < 0.8
 
 
 def test_calibrate_then_hunt_photographs_the_crater(rig):

@@ -236,10 +236,21 @@ def watch(grab, score, target_i: int, smooth: int, min_s: float, max_s: float,
                  seconds=clock() - t0, rising=rising)
 
 
+TIE = 0.02  # scores this close count as equal: a sure model gives a whole patch of windows 1.00
+REACH = 0.35  # a revisit may settle at most this many squares from the spot it went back for
+
+
 def pick_candidates(found: list, min_deg: float, limit: int) -> list:
-    """Strongest first, dropping any within min_deg of a stronger one (non-max suppression)."""
+    """Strongest first, dropping any within min_deg of a stronger one (non-max suppression).
+
+    Equal scores go to the window with the most crater around it, which is the
+    middle of the patch rather than whichever corner was scanned first.
+    """
+    def support(c):
+        return sum(o.find_p for o in found if math.hypot(c.pan - o.pan, c.tilt - o.tilt) < min_deg)
+
     kept = []
-    for c in sorted(found, key=lambda c: -c.find_p):
+    for c in sorted(found, key=lambda c: (-round(c.find_p / TIE), -support(c))):
         if all(math.hypot(c.pan - k.pan, c.tilt - k.tilt) >= min_deg for k in kept):
             kept.append(c)
         if len(kept) >= limit:
@@ -607,41 +618,71 @@ def run_hunt(args, cfg: Config, corners: list[Corner], crop: float, threshold: f
     return 0
 
 
-def _refine(frames, view, corners, side, classify, target_i, x0, y0, margin: float = 0.0):
-    """Coarse-to-fine search for the best-scoring square around (x0, y0), no moving.
+def _refine(frames, view, corners, side, classify, target_i, x0, y0, margin: float = 0.0,
+            near=None, reach: float = 0.0):
+    """Find the best-scoring square around (x0, y0), no moving.
 
-    Tries the 8 neighbours a quarter square away, moves to the best, and halves
-    the step whenever the centre wins, down to a sixteenth of a square.
+    Scores a lattice a quarter square apart, out to half a square each way. If
+    several touching squares tie for best, it takes the middle of them, so the
+    crater ends up centred; picking the first would drift up and to the left.
+    Only a score short of certain is then climbed further, in finer steps.
+
+    near, reach: stay within `reach` pixels of this spot, so a faint crater's
+    revisit can't slide over to a stronger one next door.
     """
     scores: dict = {}
+    start = (x0, y0)
 
     def score(x, y):
         if (x, y) not in scores:
-            if not window_on_board(view, corners, x, y, side, margin):
+            far = near is not None and math.hypot(x - near[0], y - near[1]) > reach
+            if (far and (x, y) != start) or not window_on_board(view, corners, x, y, side, margin):
                 scores[(x, y)] = None
             else:
                 scores[(x, y)] = score_windows(frames, [(x, y)], side, classify)[0]
         return scores[(x, y)]
 
-    best = (x0, y0)
-    if score(*best) is None:
-        return best, score_windows(frames, [best], side, classify)[0]
+    def value(xy):
+        p = score(*xy)
+        return -1.0 if p is None else float(p[target_i])
+
+    if score(*start) is None:
+        return start, score_windows(frames, [start], side, classify)[0]
+
     step = max(1, side // 4)
-    while step >= max(1, side // 16):
+    cells = {(i, j): (x0 + i * step, y0 + j * step) for j in range(-2, 3) for i in range(-2, 3)}
+    peak = max(value(xy) for xy in cells.values())
+    tied = {ij for ij, xy in cells.items() if value(xy) >= peak - TIE}
+
+    # Only the patch nearest the start: a second crater in view mustn't pull the aim.
+    patch, todo = set(), [min(tied, key=lambda ij: (math.hypot(*ij), ij))]
+    while todo:
+        i, j = todo.pop()
+        if (i, j) in patch:
+            continue
+        patch.add((i, j))
+        todo += [n for n in ((i + 1, j), (i - 1, j), (i, j + 1), (i, j - 1)) if n in tied]
+    mi, mj = (sum(v) / len(patch) for v in zip(*patch))
+    best = (round(x0 + mi * step), round(y0 + mj * step))
+    if value(best) < peak - TIE:  # an odd-shaped patch can have a poor middle
+        best = cells[min(patch, key=lambda ij: (math.hypot(ij[0] - mi, ij[1] - mj), ij))]
+
+    # Not sure yet: climb as far as it helps, since a hard crater may peak off the lattice.
+    step = max(1, side // 4)
+    while step >= max(1, side // 16) and value(best) < 1 - TIE:
         around = [(best[0] + dx, best[1] + dy) for dy in (-step, 0, step) for dx in (-step, 0, step)]
-        ok = [xy for xy in around if score(*xy) is not None]
-        top = max(ok, key=lambda xy: scores[xy][target_i])
-        if top == best:
-            step //= 2
-        else:
+        top = max(around, key=value)
+        if value(top) > value(best):
             best = top
+        else:
+            step //= 2
     return best, scores[best]
 
 
 def _confirm(c: Candidate, aim, camera, pt, step, corners, side, classify, s, target_i,
              threshold: float = 1.0, on_update=None):
     """Aim at the candidate, watch it settle, find the best square around it, re-aim if far off."""
-    pan, tilt = c.pan, c.tilt
+    pan, tilt = spot = c.pan, c.tilt
     for attempt in range(s.refine_steps + 1):
         aim(pan, tilt)
         first = camera.grab()
@@ -656,7 +697,7 @@ def _confirm(c: Candidate, aim, camera, pt, step, corners, side, classify, s, ta
         frames = seen.frames or [first]
         c.watched_s += seen.seconds
         (bx, by), probs = _refine(frames, view, corners, side, classify, target_i, cx, cy,
-                                  s.edge_margin)
+                                  s.edge_margin, near=view.to_px(*spot), reach=REACH * side)
         c.confirm_p, c.frame, c.xy = float(probs[target_i]), frames[-1], (bx, by)
         c.probs = [float(v) for v in probs]
         c.pan, c.tilt = view.to_angle(bx, by)
