@@ -28,3 +28,7 @@ data/runs/
 hailort.log
 k_measure.png
 data/fi/
+
+# Fault injection and board scan results (kept on purpose)
+!results/**/*.jpg
+!results/**/*.png

@@ -1,0 +1,611 @@
+time,frame,mode,bits,golden,pred,changed,golden_conf,pred_conf_of_golden,conf_drop,golden_p_target,pred_p_target,target_changed,label,golden_correct,pred_correct,flipped,pan,tilt,stage
+1796326253.001,1,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,swiss cheese:6,,,live
+1796326253.008,2,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,impact ejecta:0,90.0,90.0,live
+1796326253.014,3,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,bright dune:0,90.0,90.0,live
+1796326253.064,4,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,dark dune:1,90.0,90.0,live
+1796326253.206,5,output,1,other,other,0,1.0000,1.0000,0.0000,0.0000,0.0000,0,,,,dark dune:3,90.0,90.0,live
+1796326253.278,6,output,1,other,other,0,0.9961,0.9804,0.0157,0.0000,0.0000,0,,,,other:2,90.0,90.0,live
+1796326253.358,7,output,1,other,other,0,0.9333,0.9961,-0.0627,0.0000,0.0000,0,,,,other:4,90.0,90.0,live
+1796326253.413,8,output,1,other,other,0,0.9882,0.9961,-0.0078,0.0000,0.0000,0,,,,other:1,90.0,90.0,live
+1796326253.495,9,output,1,other,other,0,0.9608,0.9608,0.0000,0.0000,0.0314,0,,,,crater:3,90.0,90.0,live
+1796326253.557,10,output,1,other,other,0,0.9686,0.9686,0.0000,0.0000,0.0000,0,,,,swiss cheese:4,90.0,90.0,live
+1796326253.632,11,output,1,other,other,0,0.9765,0.9765,0.0000,0.0000,0.0000,0,,,,impact ejecta:1,90.0,90.0,live
+1796326253.696,12,output,1,other,other,0,0.9765,0.9765,0.0000,0.0000,0.0000,0,,,,spider:2,90.0,90.0,live
+1796326253.761,13,output,1,other,other,0,0.9725,0.9725,0.0000,0.0000,0.0000,0,,,,bright dune:0,90.0,90.0,live
+1796326253.831,14,output,1,other,other,0,0.9412,0.9412,0.0000,0.0000,0.0000,0,,,,bright dune:6,90.0,90.0,live
+1796326253.901,15,output,1,other,other,0,0.9333,0.9333,0.0000,0.0000,0.0000,0,,,,spider:6,90.0,90.0,live
+1796326253.970,16,output,1,other,other,0,0.9647,0.9647,0.0000,0.0000,0.0000,0,,,,impact ejecta:6,90.0,90.0,live
+1796326254.040,17,output,1,other,other,0,0.9412,0.9412,0.0000,0.0000,0.0000,0,,,,impact ejecta:0,90.0,90.0,live
+1796326254.179,18,output,1,other,other,0,0.9647,0.9647,0.0000,0.0000,0.0000,0,,,,bright dune:2,90.0,90.0,live
+1796326254.250,19,output,1,other,other,0,0.9725,0.9725,0.0000,0.0000,0.0000,0,,,,bright dune:3,90.0,90.0,live
+1796326254.328,20,output,1,other,other,0,0.8941,0.8941,0.0000,0.0000,0.0000,0,,,,spider:3,90.0,90.0,live
+1796326254.458,21,output,1,other,other,0,0.9333,0.9333,0.0000,0.0000,0.0000,0,,,,dark dune:1,90.0,90.0,live
+1796326254.528,22,output,1,other,other,0,0.8431,0.8431,0.0000,0.0000,0.0000,0,,,,swiss cheese:4,90.0,90.0,live
+1796326254.598,23,output,1,other,other,0,0.8431,0.8431,0.0000,0.0000,0.0000,0,,,,impact ejecta:2,90.0,90.0,live
+1796326254.737,24,output,1,other,other,0,0.9098,0.9137,-0.0039,0.0000,0.0000,0,,,,other:0,90.0,90.0,live
+1796326254.806,25,output,1,other,other,0,0.9098,0.9098,0.0000,0.0000,0.0000,0,,,,slope streak:1,90.0,90.0,live
+1796326254.876,26,output,1,other,other,0,0.8941,0.8941,0.0000,0.0000,0.0000,0,,,,swiss cheese:6,90.0,90.0,live
+1796326255.015,27,output,1,other,other,0,0.8627,0.8627,0.0000,0.0000,0.0000,0,,,,bright dune:3,90.0,90.0,live
+1796326255.085,28,output,1,other,other,0,0.8392,0.8235,0.0157,0.0000,0.0000,0,,,,other:2,90.0,90.0,live
+1796326255.155,29,output,1,other,other,0,0.8588,0.8588,0.0000,0.0000,0.0000,0,,,,swiss cheese:0,90.0,92.0,live
+1796326255.294,30,output,1,other,other,0,1.0000,1.0000,0.0000,0.0000,0.0000,0,,,,impact ejecta:6,90.0,92.0,live
+1796326255.365,31,output,1,other,other,0,0.9569,0.9569,0.0000,0.0000,0.0000,0,,,,swiss cheese:6,90.0,92.0,live
+1796326255.433,32,output,1,other,other,0,0.9804,0.9804,0.0000,0.0000,0.0314,0,,,,crater:3,90.0,94.0,live
+1796326255.573,33,output,1,other,other,0,1.0000,0.8745,0.1255,0.0000,0.0000,0,,,,other:5,90.0,94.0,live
+1796326255.643,34,output,1,other,other,0,1.0000,1.0000,0.0000,0.0000,0.0000,0,,,,swiss cheese:7,90.0,94.0,live
+1796326255.723,35,output,1,other,other,0,1.0000,0.9922,0.0078,0.0000,0.0000,0,,,,other:1,90.0,94.0,live
+1796326255.851,36,output,1,other,other,0,1.0000,1.0000,0.0000,0.0000,0.0000,0,,,,bright dune:2,90.0,94.0,live
+1796326255.921,37,output,1,other,other,0,1.0000,0.8745,0.1255,0.0000,0.0000,0,,,,other:5,90.0,94.0,live
+1796326255.991,38,output,1,other,other,0,1.0000,1.0000,0.0000,0.0000,0.0000,0,,,,dark dune:3,90.0,96.0,live
+1796326256.130,39,output,1,other,other,0,1.0000,1.0000,0.0000,0.0000,0.0000,0,,,,slope streak:6,90.0,96.0,live
+1796326256.201,40,output,1,other,other,0,1.0000,1.0000,0.0000,0.0000,0.0000,0,,,,slope streak:3,90.0,96.0,live
+1796326256.269,41,output,1,other,other,0,1.0000,1.0000,0.0000,0.0000,0.0000,0,,,,slope streak:1,90.0,96.0,live
+1796326256.411,42,output,1,other,other,0,1.0000,0.9922,0.0078,0.0000,0.0000,0,,,,other:1,90.0,96.0,live
+1796326256.479,43,output,1,other,other,0,1.0000,0.9961,0.0039,0.0000,0.0000,0,,,,other:0,90.0,96.0,live
+1796326256.558,44,output,1,other,other,0,1.0000,0.4980,0.5020,0.0000,0.0000,0,,,,other:7,90.0,96.0,live
+1796326256.624,45,output,1,other,other,0,1.0000,0.9961,0.0039,0.0000,0.0000,0,,,,other:0,90.0,96.0,live
+1796326256.762,46,output,1,other,other,0,1.0000,1.0000,0.0000,0.0000,0.0000,0,,,,impact ejecta:2,90.0,96.0,live
+1796326256.831,47,output,1,other,other,0,1.0000,1.0000,0.0000,0.0000,0.0000,0,,,,bright dune:1,90.0,96.0,live
+1796326256.901,48,output,1,other,other,0,1.0000,1.0000,0.0000,0.0000,0.0000,0,,,,impact ejecta:1,90.0,98.0,live
+1796326256.971,49,output,1,other,other,0,1.0000,1.0000,0.0000,0.0000,0.0000,0,,,,dark dune:0,90.0,98.0,live
+1796326257.113,50,output,1,other,other,0,0.9804,0.9804,0.0000,0.0235,0.0235,0,,,,bright dune:7,90.0,98.0,live
+1796326257.175,51,output,1,other,other,0,0.9961,0.9961,0.0000,0.0078,0.0078,0,,,,swiss cheese:0,90.0,98.0,live
+1796326257.254,52,output,1,other,other,0,0.9647,0.9647,0.0000,0.0392,0.0392,0,,,,slope streak:0,90.0,98.0,live
+1796326257.314,53,output,1,other,other,0,0.9882,0.9882,0.0000,0.0157,0.0157,0,,,,slope streak:5,90.0,98.0,live
+1796326257.454,54,output,1,other,other,0,0.9882,0.9882,0.0000,0.0157,0.0157,0,,,,spider:7,90.0,98.0,live
+1796326257.533,55,output,1,other,other,0,0.9922,0.9922,0.0000,0.0118,0.0118,0,,,,swiss cheese:3,90.0,98.0,live
+1796326257.596,56,output,1,other,other,0,0.8471,0.8471,0.0000,0.1569,0.1569,0,,,,spider:6,88.0,98.0,live
+1796326257.733,57,output,1,crater,crater,0,0.9922,0.9922,0.0000,0.9922,0.9922,0,,,,slope streak:0,88.0,98.0,live
+1796326257.813,58,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,impact ejecta:3,88.0,98.0,live
+1796326257.881,59,output,1,crater,crater,0,0.9961,0.9961,0.0000,0.9961,0.9961,0,,,,spider:4,86.0,98.0,live
+1796326258.011,60,output,1,crater,crater,0,0.5686,0.5686,0.0000,0.5686,0.5686,0,,,,impact ejecta:1,86.0,98.0,live
+1796326258.084,61,output,1,other,other,0,0.7451,0.7451,0.0000,0.2549,0.2549,0,,,,swiss cheese:5,86.0,98.0,live
+1796326258.160,62,output,1,crater,crater,0,0.5765,0.5765,0.0000,0.5765,0.5765,0,,,,impact ejecta:4,86.0,98.0,live
+1796326258.290,63,output,1,other,other,0,0.5020,0.5020,0.0000,0.5020,0.5020,0,,,,impact ejecta:5,86.0,98.0,live
+1796326258.360,64,output,1,crater,crater,0,0.5412,0.5412,0.0000,0.5412,0.5412,0,,,,slope streak:0,86.0,98.0,live
+1796326258.439,65,output,1,crater,crater,0,0.6510,0.6510,0.0000,0.6510,0.6510,0,,,,spider:0,86.0,98.0,live
+1796326258.569,66,output,1,other,other,0,0.6157,0.6157,0.0000,0.3882,0.3843,0,,,,crater:0,86.0,98.0,live
+1796326258.638,67,output,1,other,other,0,0.6157,0.6157,0.0000,0.3882,0.3882,0,,,,bright dune:5,86.0,98.0,live
+1796326258.708,68,output,1,crater,crater,0,0.5765,0.5765,0.0000,0.5765,0.5765,0,,,,impact ejecta:6,86.0,98.0,live
+1796326258.847,69,output,1,crater,crater,0,0.5765,0.5765,0.0000,0.5765,0.5765,0,,,,swiss cheese:6,86.0,98.0,live
+1796326258.927,70,output,1,crater,crater,0,0.5412,0.5412,0.0000,0.5412,0.5412,0,,,,bright dune:1,86.0,98.0,live
+1796326258.992,71,output,1,crater,crater,0,0.6510,0.6510,0.0000,0.6510,0.6510,0,,,,slope streak:0,88.0,98.0,live
+1796326259.056,72,output,1,other,other,0,0.5765,0.5765,0.0000,0.4235,0.4235,0,,,,dark dune:3,88.0,98.0,live
+1796326259.199,73,output,1,crater,crater,0,0.8824,0.8824,0.0000,0.8824,0.8824,0,,,,slope streak:3,88.0,98.0,live
+1796326259.265,74,output,1,crater,crater,0,0.9922,0.9922,0.0000,0.9922,0.9922,0,,,,slope streak:7,88.0,98.0,live
+1796326259.345,75,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,impact ejecta:6,88.0,98.0,live
+1796326259.404,76,output,1,crater,crater,0,0.9490,0.9490,0.0000,0.9490,0.9490,0,,,,spider:0,88.0,98.0,live
+1796326259.544,77,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,other:4,88.0,98.0,live
+1796326259.614,78,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,spider:3,88.0,98.0,live
+1796326259.683,79,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,bright dune:2,88.0,98.0,live
+1796326259.825,80,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,dark dune:6,88.0,98.0,live
+1796326259.896,81,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,impact ejecta:3,88.0,98.0,live
+1796326259.973,82,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,bright dune:4,88.0,98.0,live
+1796326260.031,83,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,dark dune:0,88.0,98.0,live
+1796326260.171,84,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,dark dune:4,88.0,98.0,live
+1796326260.250,85,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,impact ejecta:6,88.0,98.0,live
+1796326260.310,86,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,bright dune:6,88.0,98.0,live
+1796326260.379,87,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,bright dune:0,88.0,98.0,live
+1796326260.519,88,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,dark dune:5,88.0,98.0,live
+1796326260.591,89,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,swiss cheese:0,88.0,98.0,live
+1796326260.658,90,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,slope streak:1,88.0,98.0,live
+1796326260.801,91,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,dark dune:5,88.0,98.0,live
+1796326260.868,92,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,spider:0,88.0,98.0,live
+1796326260.947,93,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,,,,dark dune:0,88.0,98.0,live
+1796326261.007,94,output,1,crater,crater,0,1.0000,0.7490,0.2510,1.0000,0.7490,0,other,0,0,crater:6,88.0,98.0,live
+1796326261.146,95,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,other,0,0,impact ejecta:5,88.0,98.0,live
+1796326261.226,96,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,other,0,0,bright dune:7,88.0,98.0,live
+1796326261.292,97,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,other,0,0,other:3,88.0,98.0,live
+1796326261.425,98,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,other,0,0,other:5,88.0,98.0,live
+1796326261.503,99,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,other,0,0,slope streak:0,88.0,98.0,live
+1796326261.574,100,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:5,88.0,98.0,live
+1796326261.704,101,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:1,88.0,98.0,live
+1796326261.773,102,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:2,88.0,98.0,live
+1796326261.843,103,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:4,88.0,98.0,live
+1796326261.983,104,output,1,crater,crater,0,1.0000,0.4980,0.5020,1.0000,0.4980,0,crater,1,1,crater:7,88.0,98.0,live
+1796326262.052,105,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:2,88.0,98.0,live
+1796326262.132,106,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:0,88.0,98.0,live
+1796326262.266,107,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:5,88.0,98.0,live
+1796326262.334,108,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:3,88.0,98.0,live
+1796326262.404,109,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:2,88.0,98.0,live
+1796326262.475,110,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:5,88.0,98.0,live
+1796326262.617,111,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:4,88.0,98.0,live
+1796326262.679,112,output,1,crater,crater,0,1.0000,0.9922,0.0078,1.0000,0.9922,0,crater,1,1,crater:1,88.0,98.0,live
+1796326262.748,113,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:7,88.0,98.0,live
+1796326262.818,114,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:4,88.0,98.0,live
+1796326262.958,115,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:1,88.0,98.0,live
+1796326263.037,116,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:2,88.0,98.0,live
+1796326263.099,117,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:5,88.0,98.0,live
+1796326263.167,118,output,1,crater,crater,0,1.0000,0.7490,0.2510,1.0000,0.7490,0,crater,1,1,crater:6,88.0,98.0,live
+1796326263.306,119,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:1,88.0,98.0,live
+1796326263.376,120,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:3,88.0,98.0,live
+1796326263.455,121,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:4,88.0,98.0,live
+1796326263.585,122,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:1,88.0,98.0,live
+1796326263.654,123,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:7,88.0,98.0,live
+1796326263.734,124,output,1,crater,crater,0,1.0000,0.9373,0.0627,1.0000,0.9373,0,crater,1,1,crater:4,88.0,98.0,live
+1796326263.863,125,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:4,88.0,98.0,live
+1796326263.933,126,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:5,88.0,98.0,live
+1796326264.012,127,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:7,88.0,98.0,live
+1796326264.143,128,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:5,88.0,98.0,live
+1796326264.212,129,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:1,88.0,98.0,live
+1796326264.282,130,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:3,88.0,98.0,live
+1796326264.361,131,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:1,88.0,98.0,live
+1796326264.491,132,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:3,88.0,98.0,live
+1796326264.560,133,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:0,88.0,98.0,live
+1796326264.630,134,output,1,crater,crater,0,1.0000,0.9373,0.0627,1.0000,0.9373,0,crater,1,1,crater:4,88.0,98.0,live
+1796326264.769,135,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:0,88.0,98.0,live
+1796326264.841,136,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:4,88.0,98.0,live
+1796326264.918,137,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:3,88.0,98.0,live
+1796326265.048,138,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:7,88.0,98.0,live
+1796326265.119,139,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:0,88.0,98.0,live
+1796326265.188,140,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:6,88.0,98.0,live
+1796326265.329,141,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:0,88.0,98.0,live
+1796326265.403,142,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:0,88.0,98.0,live
+1796326265.475,143,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:0,88.0,98.0,live
+1796326265.535,144,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:3,88.0,98.0,live
+1796326265.675,145,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:2,88.0,98.0,live
+1796326265.754,146,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:4,88.0,98.0,live
+1796326265.814,147,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:6,88.0,98.0,live
+1796326265.883,148,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:5,88.0,98.0,live
+1796326266.023,149,output,1,crater,crater,0,1.0000,0.9373,0.0627,1.0000,0.9373,0,crater,1,1,crater:4,88.0,98.0,live
+1796326266.100,150,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:7,88.0,98.0,live
+1796326266.172,151,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:3,88.0,98.0,live
+1796326266.302,152,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:3,88.0,98.0,live
+1796326266.372,153,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:4,88.0,98.0,live
+1796326266.451,154,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:7,88.0,98.0,live
+1796326266.581,155,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:6,88.0,98.0,live
+1796326266.651,156,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:7,88.0,98.0,live
+1796326266.729,157,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:6,88.0,98.0,live
+1796326266.860,158,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:4,88.0,98.0,live
+1796326266.929,159,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:1,88.0,98.0,live
+1796326267.007,160,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:5,88.0,98.0,live
+1796326267.139,161,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:5,88.0,98.0,live
+1796326267.207,162,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:0,88.0,98.0,live
+1796326267.277,163,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:2,88.0,98.0,live
+1796326267.356,164,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:7,88.0,98.0,live
+1796326267.488,165,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:2,88.0,98.0,live
+1796326267.556,166,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:1,88.0,98.0,live
+1796326267.626,167,output,1,crater,crater,0,1.0000,0.7490,0.2510,1.0000,0.7490,0,crater,1,1,crater:6,88.0,98.0,live
+1796326267.775,168,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:2,88.0,98.0,live
+1796326267.838,169,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:4,88.0,98.0,live
+1796326267.907,170,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:2,88.0,98.0,live
+1796326267.974,171,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:2,88.0,98.0,live
+1796326268.115,172,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:7,88.0,98.0,live
+1796326268.183,173,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:7,88.0,98.0,live
+1796326268.262,174,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:5,88.0,98.0,live
+1796326268.322,175,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:3,88.0,98.0,live
+1796326268.462,176,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:3,88.0,98.0,live
+1796326268.531,177,output,1,crater,crater,0,1.0000,0.9686,0.0314,1.0000,0.9686,0,crater,1,1,crater:3,88.0,98.0,live
+1796326268.601,178,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:7,88.0,98.0,live
+1796326268.741,179,output,1,crater,crater,0,1.0000,0.9961,0.0039,1.0000,0.9961,0,crater,1,1,crater:0,88.0,98.0,live
+1796326268.820,180,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:6,88.0,98.0,live
+1796326268.888,181,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:6,88.0,98.0,live
+1796326269.020,182,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:3,88.0,98.0,live
+1796326269.090,183,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:2,88.0,98.0,live
+1796326269.168,184,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:5,88.0,98.0,live
+1796326269.298,185,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:7,88.0,98.0,live
+1796326269.367,186,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:0,88.0,98.0,live
+1796326269.437,187,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:7,88.0,98.0,live
+1796326269.576,188,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:7,88.0,98.0,live
+1796326269.646,189,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:5,88.0,98.0,live
+1796326269.716,190,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:6,88.0,98.0,live
+1796326269.855,191,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:4,88.0,98.0,live
+1796326269.925,192,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:5,88.0,98.0,live
+1796326269.994,193,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:7,88.0,98.0,live
+1796326270.134,194,output,1,crater,crater,0,1.0000,0.9922,0.0078,1.0000,0.9922,0,crater,1,1,crater:1,88.0,98.0,live
+1796326270.213,195,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:1,88.0,98.0,live
+1796326270.282,196,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:6,88.0,98.0,live
+1796326270.342,197,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:7,88.0,98.0,live
+1796326270.482,198,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:0,88.0,98.0,live
+1796326270.552,199,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:0,88.0,98.0,live
+1796326270.631,200,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:4,88.0,98.0,live
+1796326270.695,201,output,1,crater,crater,0,1.0000,0.7490,0.2510,1.0000,0.7490,0,crater,1,1,crater:6,88.0,98.0,live
+1796326270.830,202,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:6,88.0,98.0,live
+1796326270.900,203,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:4,88.0,98.0,live
+1796326270.970,204,output,1,crater,crater,0,1.0000,0.7490,0.2510,1.0000,0.7490,0,crater,1,1,crater:6,88.0,98.0,live
+1796326271.049,205,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:1,88.0,98.0,live
+1796326271.179,206,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:3,88.0,98.0,live
+1796326271.248,207,output,1,crater,crater,0,1.0000,0.9961,0.0039,1.0000,0.9961,0,crater,1,1,crater:0,88.0,98.0,live
+1796326271.318,208,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:3,88.0,98.0,live
+1796326271.458,209,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:6,88.0,98.0,live
+1796326271.537,210,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:1,88.0,98.0,live
+1796326271.599,211,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:3,88.0,98.0,live
+1796326271.666,212,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:2,88.0,98.0,live
+1796326271.806,213,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:2,88.0,98.0,live
+1796326271.876,214,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:4,88.0,98.0,live
+1796326271.955,215,output,1,crater,crater,0,1.0000,0.9922,0.0078,1.0000,0.9922,0,crater,1,1,crater:1,88.0,98.0,live
+1796326272.084,216,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:3,88.0,98.0,live
+1796326272.155,217,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:4,88.0,98.0,live
+1796326272.234,218,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:2,88.0,98.0,live
+1796326272.363,219,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:4,88.0,98.0,live
+1796326272.433,220,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:6,88.0,98.0,live
+1796326272.512,221,output,1,crater,crater,0,1.0000,0.9686,0.0314,1.0000,0.9686,0,crater,1,1,crater:3,88.0,98.0,live
+1796326272.643,222,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:7,88.0,98.0,live
+1796326272.713,223,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:0,88.0,98.0,live
+1796326272.781,224,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:1,88.0,98.0,live
+1796326272.860,225,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:3,88.0,98.0,live
+1796326272.994,226,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:6,88.0,98.0,live
+1796326273.063,227,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:3,88.0,98.0,live
+1796326273.133,228,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:1,88.0,98.0,live
+1796326273.204,229,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:5,88.0,98.0,live
+1796326273.346,230,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:0,88.0,98.0,live
+1796326273.408,231,output,1,crater,crater,0,1.0000,0.9922,0.0078,1.0000,0.9922,0,crater,1,1,crater:1,88.0,98.0,live
+1796326273.478,232,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:0,88.0,98.0,live
+1796326273.557,233,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:1,88.0,98.0,live
+1796326273.688,234,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:3,88.0,98.0,live
+1796326273.766,235,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:1,88.0,98.0,live
+1796326273.826,236,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:4,88.0,98.0,live
+1796326273.895,237,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:7,88.0,98.0,live
+1796326274.035,238,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:5,88.0,98.0,live
+1796326274.115,239,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:7,88.0,98.0,live
+1796326274.184,240,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:4,88.0,98.0,live
+1796326274.314,241,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:1,88.0,98.0,live
+1796326274.384,242,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:6,88.0,98.0,live
+1796326274.463,243,output,1,crater,crater,0,1.0000,0.7490,0.2510,1.0000,0.7490,0,crater,1,1,crater:6,88.0,98.0,live
+1796326274.592,244,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:3,88.0,98.0,live
+1796326274.662,245,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:7,88.0,98.0,live
+1796326274.732,246,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:5,88.0,98.0,live
+1796326274.871,247,output,1,crater,crater,0,1.0000,0.9922,0.0078,1.0000,0.9922,0,crater,1,1,crater:1,88.0,98.0,live
+1796326274.941,248,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:3,88.0,98.0,live
+1796326275.020,249,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:0,88.0,98.0,live
+1796326275.150,250,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:0,88.0,98.0,live
+1796326275.219,251,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:1,88.0,98.0,live
+1796326275.292,252,output,1,crater,crater,0,1.0000,0.4980,0.5020,1.0000,0.4980,0,crater,1,1,crater:7,88.0,98.0,live
+1796326275.368,253,output,1,crater,crater,0,1.0000,0.8745,0.1255,1.0000,0.8745,0,crater,1,1,crater:5,88.0,98.0,live
+1796326275.499,254,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:0,88.0,98.0,live
+1796326275.568,255,output,1,crater,crater,0,1.0000,0.8745,0.1255,1.0000,0.8745,0,crater,1,1,crater:5,88.0,98.0,live
+1796326275.647,256,output,1,crater,crater,0,1.0000,0.7490,0.2510,1.0000,0.7490,0,crater,1,1,crater:6,88.0,98.0,live
+1796326275.777,257,output,1,crater,crater,0,1.0000,0.9961,0.0039,1.0000,0.9961,0,crater,1,1,crater:0,88.0,98.0,live
+1796326275.856,258,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:7,88.0,98.0,live
+1796326275.916,259,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:1,88.0,98.0,live
+1796326275.986,260,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:2,88.0,98.0,live
+1796326276.125,261,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:3,88.0,98.0,live
+1796326276.195,262,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:5,88.0,98.0,live
+1796326276.264,263,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:6,88.0,98.0,live
+1796326276.404,264,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:3,88.0,98.0,live
+1796326276.474,265,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:0,88.0,98.0,live
+1796326276.553,266,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:3,88.0,98.0,live
+1796326276.683,267,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:3,88.0,98.0,live
+1796326276.762,268,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:3,88.0,98.0,live
+1796326276.822,269,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:5,88.0,98.0,live
+1796326276.891,270,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:2,88.0,98.0,live
+1796326277.031,271,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:4,88.0,98.0,live
+1796326277.100,272,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:2,88.0,98.0,live
+1796326277.170,273,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:7,88.0,98.0,live
+1796326277.310,274,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:4,88.0,98.0,live
+1796326277.380,275,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:4,88.0,98.0,live
+1796326277.459,276,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:0,88.0,98.0,live
+1796326277.589,277,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:5,88.0,98.0,live
+1796326277.658,278,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:5,88.0,98.0,live
+1796326277.737,279,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:0,88.0,98.0,live
+1796326277.867,280,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:7,88.0,98.0,live
+1796326277.946,281,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:5,88.0,98.0,live
+1796326278.008,282,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:3,88.0,98.0,live
+1796326278.076,283,output,1,crater,crater,0,1.0000,0.7490,0.2510,1.0000,0.7490,0,crater,1,1,crater:6,88.0,98.0,live
+1796326278.216,284,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:6,88.0,98.0,live
+1796326278.285,285,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:1,88.0,98.0,live
+1796326278.364,286,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:6,88.0,98.0,live
+1796326278.499,287,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:4,88.0,98.0,live
+1796326278.568,288,output,1,crater,crater,0,1.0000,0.9922,0.0078,1.0000,0.9922,0,crater,1,1,crater:1,88.0,98.0,live
+1796326278.637,289,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:4,88.0,98.0,live
+1796326278.708,290,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:2,88.0,98.0,live
+1796326278.850,291,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:2,88.0,98.0,live
+1796326278.912,292,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:2,88.0,98.0,live
+1796326278.982,293,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:4,88.0,98.0,live
+1796326279.051,294,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:2,88.0,98.0,live
+1796326279.191,295,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:5,88.0,98.0,live
+1796326279.260,296,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:4,88.0,98.0,live
+1796326279.340,297,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:2,88.0,98.0,live
+1796326279.470,298,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:2,88.0,98.0,live
+1796326279.549,299,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:7,88.0,98.0,live
+1796326279.608,300,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:5,88.0,98.0,live
+1796326279.678,301,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:7,88.0,98.0,live
+1796326279.818,302,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:0,88.0,98.0,live
+1796326279.889,303,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:6,88.0,98.0,live
+1796326279.966,304,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:7,88.0,98.0,live
+1796326280.097,305,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:7,88.0,98.0,live
+1796326280.166,306,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:5,88.0,98.0,live
+1796326280.236,307,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:0,88.0,98.0,live
+1796326280.376,308,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:1,88.0,98.0,live
+1796326280.454,309,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:1,88.0,98.0,live
+1796326280.514,310,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:1,88.0,98.0,live
+1796326280.584,311,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:4,88.0,98.0,live
+1796326280.724,312,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:4,88.0,98.0,live
+1796326280.793,313,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:0,88.0,98.0,live
+1796326280.863,314,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:4,88.0,98.0,live
+1796326281.004,315,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:2,88.0,98.0,live
+1796326281.072,316,output,1,crater,crater,0,1.0000,0.9961,0.0039,1.0000,0.9961,0,crater,1,1,crater:0,88.0,98.0,live
+1796326281.152,317,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:2,88.0,98.0,live
+1796326281.211,318,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:7,88.0,98.0,live
+1796326281.351,319,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:2,88.0,98.0,live
+1796326281.430,320,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:3,88.0,98.0,live
+1796326281.495,321,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:6,88.0,98.0,live
+1796326281.629,322,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:0,88.0,98.0,live
+1796326281.708,323,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:3,88.0,98.0,live
+1796326281.778,324,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:3,88.0,98.0,live
+1796326281.908,325,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:4,88.0,98.0,live
+1796326281.978,326,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:7,88.0,98.0,live
+1796326282.057,327,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:7,88.0,98.0,live
+1796326282.187,328,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:6,88.0,98.0,live
+1796326282.266,329,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:4,88.0,98.0,live
+1796326282.326,330,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:1,88.0,98.0,live
+1796326282.395,331,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:0,88.0,98.0,live
+1796326282.535,332,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:3,88.0,98.0,live
+1796326282.615,333,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:6,88.0,98.0,live
+1796326282.684,334,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:1,88.0,98.0,live
+1796326282.814,335,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:0,88.0,98.0,live
+1796326282.883,336,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:7,88.0,98.0,live
+1796326282.962,337,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:0,88.0,98.0,live
+1796326283.093,338,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:0,88.0,98.0,live
+1796326283.162,339,output,1,crater,crater,0,1.0000,0.9843,0.0157,1.0000,0.9843,0,crater,1,1,crater:2,88.0,98.0,live
+1796326283.241,340,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:0,88.0,98.0,live
+1796326283.371,341,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:0,88.0,98.0,live
+1796326283.450,342,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:6,88.0,98.0,live
+1796326283.510,343,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:4,88.0,98.0,live
+1796326283.580,344,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:7,88.0,98.0,live
+1796326283.719,345,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:7,88.0,98.0,live
+1796326283.791,346,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:4,88.0,98.0,live
+1796326283.868,347,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:4,88.0,98.0,live
+1796326284.003,348,output,1,crater,crater,0,1.0000,0.9686,0.0314,1.0000,0.9686,0,crater,1,1,crater:3,88.0,98.0,live
+1796326284.071,349,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:1,88.0,98.0,live
+1796326284.141,350,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:0,88.0,98.0,live
+1796326284.212,351,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:1,88.0,98.0,live
+1796326284.354,352,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:3,88.0,98.0,live
+1796326284.416,353,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:1,88.0,98.0,live
+1796326284.486,354,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:2,88.0,98.0,live
+1796326284.555,355,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:1,88.0,98.0,live
+1796326284.695,356,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:5,88.0,98.0,live
+1796326284.764,357,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:4,88.0,98.0,live
+1796326284.844,358,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:3,88.0,98.0,live
+1796326284.974,359,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:5,88.0,98.0,live
+1796326285.053,360,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:7,88.0,98.0,live
+1796326285.113,361,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:0,88.0,98.0,live
+1796326285.182,362,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:7,88.0,98.0,live
+1796326285.322,363,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:7,88.0,98.0,live
+1796326285.391,364,output,1,crater,crater,0,1.0000,0.4980,0.5020,1.0000,0.4980,0,crater,1,1,crater:7,88.0,98.0,live
+1796326285.461,365,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:4,88.0,98.0,live
+1796326285.540,366,output,1,crater,crater,0,1.0000,0.9922,0.0078,1.0000,0.9922,0,crater,1,1,crater:1,88.0,98.0,live
+1796326285.670,367,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:6,88.0,98.0,live
+1796326285.750,368,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:2,88.0,98.0,live
+1796326285.809,369,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:3,88.0,98.0,live
+1796326285.879,370,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:5,88.0,98.0,live
+1796326286.018,371,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:4,88.0,98.0,live
+1796326286.090,372,output,1,crater,crater,0,1.0000,0.9843,0.0157,1.0000,0.9843,0,crater,1,1,crater:2,88.0,98.0,live
+1796326286.167,373,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:3,88.0,98.0,live
+1796326286.298,374,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:1,88.0,98.0,live
+1796326286.367,375,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:1,88.0,98.0,live
+1796326286.447,376,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:2,88.0,98.0,live
+1796326286.576,377,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:4,88.0,98.0,live
+1796326286.655,378,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:3,88.0,98.0,live
+1796326286.715,379,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:5,88.0,98.0,live
+1796326286.784,380,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:5,88.0,98.0,live
+1796326286.924,381,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:7,88.0,98.0,live
+1796326286.999,382,output,1,crater,crater,0,1.0000,0.9373,0.0627,1.0000,0.9373,0,crater,1,1,crater:4,88.0,98.0,live
+1796326287.073,383,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:2,88.0,98.0,live
+1796326287.203,384,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:1,88.0,98.0,live
+1796326287.272,385,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:0,88.0,98.0,live
+1796326287.352,386,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:1,88.0,98.0,live
+1796326287.482,387,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:3,88.0,98.0,live
+1796326287.551,388,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:5,88.0,98.0,live
+1796326287.621,389,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:1,88.0,98.0,live
+1796326287.760,390,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:6,88.0,98.0,live
+1796326287.840,391,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:2,88.0,98.0,live
+1796326287.900,392,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:4,88.0,98.0,live
+1796326287.969,393,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:4,88.0,98.0,live
+1796326288.108,394,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:0,88.0,98.0,live
+1796326288.178,395,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:2,88.0,98.0,live
+1796326288.257,396,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:1,88.0,98.0,live
+1796326288.388,397,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:7,88.0,98.0,live
+1796326288.466,398,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:6,88.0,98.0,live
+1796326288.527,399,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:1,88.0,98.0,live
+1796326288.596,400,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:5,88.0,98.0,live
+1796326288.736,401,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:5,88.0,98.0,live
+1796326288.816,402,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:4,88.0,98.0,live
+1796326288.884,403,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:3,88.0,98.0,live
+1796326289.015,404,output,1,crater,crater,0,1.0000,0.9373,0.0627,1.0000,0.9373,0,crater,1,1,crater:4,88.0,98.0,live
+1796326289.084,405,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:7,88.0,98.0,live
+1796326289.163,406,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:3,88.0,98.0,live
+1796326289.293,407,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:5,88.0,98.0,live
+1796326289.362,408,output,1,crater,crater,0,1.0000,0.9373,0.0627,1.0000,0.9373,0,crater,1,1,crater:4,88.0,98.0,live
+1796326289.442,409,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:2,88.0,98.0,live
+1796326289.579,410,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:4,88.0,98.0,live
+1796326289.641,411,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:2,88.0,98.0,live
+1796326289.711,412,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:6,88.0,98.0,live
+1796326289.780,413,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:0,88.0,98.0,live
+1796326289.920,414,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:5,88.0,98.0,live
+1796326289.990,415,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:5,88.0,98.0,live
+1796326290.068,416,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:4,88.0,98.0,live
+1796326290.199,417,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:0,88.0,98.0,live
+1796326290.268,418,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:7,88.0,98.0,live
+1796326290.347,419,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:3,88.0,98.0,live
+1796326290.477,420,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:7,88.0,98.0,live
+1796326290.557,421,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:4,88.0,98.0,live
+1796326290.617,422,output,1,crater,crater,0,1.0000,0.9686,0.0314,1.0000,0.9686,0,crater,1,1,crater:3,88.0,98.0,live
+1796326290.686,423,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:3,88.0,98.0,live
+1796326290.826,424,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:0,88.0,98.0,live
+1796326290.899,425,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:3,88.0,98.0,live
+1796326290.974,426,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:4,88.0,98.0,live
+1796326291.105,427,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:5,88.0,98.0,live
+1796326291.175,428,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:6,88.0,98.0,live
+1796326291.254,429,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:1,88.0,98.0,live
+1796326291.383,430,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:5,88.0,98.0,live
+1796326291.463,431,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:4,88.0,98.0,live
+1796326291.522,432,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:1,88.0,98.0,live
+1796326291.592,433,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:6,88.0,98.0,live
+1796326291.731,434,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:7,88.0,98.0,live
+1796326291.811,435,output,1,crater,crater,0,1.0000,0.7490,0.2510,1.0000,0.7490,0,crater,1,1,crater:6,88.0,98.0,live
+1796326291.880,436,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:6,88.0,98.0,live
+1796326292.011,437,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:6,88.0,98.0,live
+1796326292.080,438,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:2,88.0,98.0,live
+1796326292.159,439,output,1,crater,crater,0,1.0000,0.9961,0.0039,1.0000,0.9961,0,crater,1,1,crater:0,88.0,98.0,live
+1796326292.289,440,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:1,88.0,98.0,live
+1796326292.359,441,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:3,88.0,98.0,live
+1796326292.438,442,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:2,88.0,98.0,live
+1796326292.567,443,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:1,88.0,98.0,live
+1796326292.647,444,output,1,crater,crater,0,1.0000,0.9961,0.0039,1.0000,0.9961,0,crater,1,1,crater:0,88.0,98.0,live
+1796326292.707,445,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:6,88.0,98.0,live
+1796326292.776,446,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:4,88.0,98.0,live
+1796326292.916,447,output,1,crater,crater,0,1.0000,0.9961,0.0039,1.0000,0.9961,0,crater,1,1,crater:0,88.0,98.0,live
+1796326292.985,448,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:4,88.0,98.0,live
+1796326293.064,449,output,1,crater,crater,0,1.0000,0.8745,0.1255,1.0000,0.8745,0,crater,1,1,crater:5,88.0,98.0,live
+1796326293.195,450,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:7,88.0,98.0,live
+1796326293.264,451,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:3,88.0,98.0,live
+1796326293.344,452,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:0,88.0,98.0,live
+1796326293.474,453,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:7,88.0,98.0,live
+1796326293.543,454,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:7,88.0,98.0,live
+1796326293.622,455,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:2,88.0,98.0,live
+1796326293.752,456,output,1,crater,crater,0,1.0000,0.9843,0.0157,1.0000,0.9843,0,crater,1,1,crater:2,88.0,98.0,live
+1796326293.821,457,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:0,88.0,98.0,live
+1796326293.892,458,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:3,88.0,98.0,live
+1796326293.970,459,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:6,88.0,98.0,live
+1796326294.100,460,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:4,88.0,98.0,live
+1796326294.170,461,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:7,88.0,98.0,live
+1796326294.249,462,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:5,88.0,98.0,live
+1796326294.379,463,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:1,88.0,98.0,live
+1796326294.458,464,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:5,88.0,98.0,live
+1796326294.518,465,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:7,88.0,98.0,live
+1796326294.589,466,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:0,88.0,98.0,live
+1796326294.734,467,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:3,88.0,98.0,live
+1796326294.797,468,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:2,88.0,98.0,live
+1796326294.867,469,output,1,crater,crater,0,1.0000,0.7490,0.2510,1.0000,0.7490,0,crater,1,1,crater:6,88.0,98.0,live
+1796326294.945,470,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:5,88.0,98.0,live
+1796326295.075,471,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:3,88.0,98.0,live
+1796326295.155,472,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:5,88.0,98.0,live
+1796326295.215,473,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:0,88.0,98.0,live
+1796326295.284,474,output,1,crater,crater,0,1.0000,0.9373,0.0627,1.0000,0.9373,0,crater,1,1,crater:4,88.0,98.0,live
+1796326295.424,475,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:7,88.0,98.0,live
+1796326295.496,476,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:3,88.0,98.0,live
+1796326295.573,477,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:5,88.0,98.0,live
+1796326295.632,478,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:7,88.0,98.0,live
+1796326295.772,479,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:1,88.0,98.0,live
+1796326295.843,480,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:7,88.0,98.0,live
+1796326295.921,481,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:0,88.0,98.0,live
+1796326296.051,482,output,1,crater,crater,0,1.0000,0.9686,0.0314,1.0000,0.9686,0,crater,1,1,crater:3,88.0,98.0,live
+1796326296.131,483,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:0,88.0,98.0,live
+1796326296.197,484,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:5,88.0,98.0,live
+1796326296.259,485,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:2,88.0,98.0,live
+1796326296.400,486,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:3,88.0,98.0,live
+1796326296.469,487,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:1,88.0,98.0,live
+1796326296.548,488,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:6,88.0,98.0,live
+1796326296.678,489,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:5,88.0,98.0,live
+1796326296.747,490,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:4,88.0,98.0,live
+1796326296.827,491,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:4,88.0,98.0,live
+1796326296.958,492,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:6,88.0,98.0,live
+1796326297.028,493,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:0,88.0,98.0,live
+1796326297.096,494,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:1,88.0,98.0,live
+1796326297.235,495,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:7,88.0,98.0,live
+1796326297.305,496,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:2,88.0,98.0,live
+1796326297.375,497,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:0,88.0,98.0,live
+1796326297.514,498,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:4,88.0,98.0,live
+1796326297.583,499,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:3,88.0,98.0,live
+1796326297.663,500,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:5,88.0,98.0,live
+1796326297.793,501,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:5,88.0,98.0,live
+1796326297.863,502,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:0,88.0,98.0,live
+1796326297.941,503,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:0,88.0,98.0,live
+1796326298.071,504,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:4,88.0,98.0,live
+1796326298.143,505,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:4,88.0,98.0,live
+1796326298.220,506,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:7,88.0,98.0,live
+1796326298.350,507,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:7,88.0,98.0,live
+1796326298.419,508,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:1,88.0,98.0,live
+1796326298.489,509,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:7,88.0,98.0,live
+1796326298.569,510,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:7,88.0,98.0,live
+1796326298.698,511,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:0,88.0,98.0,live
+1796326298.768,512,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:3,88.0,98.0,live
+1796326298.847,513,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:0,88.0,98.0,live
+1796326298.977,514,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:0,88.0,98.0,live
+1796326299.047,515,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:6,88.0,98.0,live
+1796326299.116,516,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:5,88.0,98.0,live
+1796326299.255,517,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:4,88.0,98.0,live
+1796326299.328,518,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:5,88.0,98.0,live
+1796326299.398,519,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:3,88.0,98.0,live
+1796326299.536,520,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:2,88.0,98.0,live
+1796326299.604,521,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:5,88.0,98.0,live
+1796326299.673,522,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:3,88.0,98.0,live
+1796326299.753,523,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:4,88.0,98.0,live
+1796326299.888,524,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:4,88.0,98.0,live
+1796326299.962,525,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:6,88.0,98.0,live
+1796326300.023,526,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:2,88.0,98.0,live
+1796326300.091,527,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:5,88.0,98.0,live
+1796326300.231,528,output,1,crater,crater,0,1.0000,0.7490,0.2510,1.0000,0.7490,0,crater,1,1,crater:6,88.0,98.0,live
+1796326300.303,529,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:2,88.0,98.0,live
+1796326300.370,530,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:7,88.0,98.0,live
+1796326300.510,531,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:4,88.0,98.0,live
+1796326300.579,532,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:2,88.0,98.0,live
+1796326300.659,533,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:2,88.0,98.0,live
+1796326300.718,534,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:2,88.0,98.0,live
+1796326300.858,535,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:5,88.0,98.0,live
+1796326300.937,536,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:7,88.0,98.0,live
+1796326301.000,537,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:3,88.0,98.0,live
+1796326301.137,538,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:2,88.0,98.0,live
+1796326301.218,539,output,1,crater,crater,0,1.0000,0.9686,0.0314,1.0000,0.9686,0,crater,1,1,crater:3,88.0,98.0,live
+1796326301.286,540,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:0,88.0,98.0,live
+1796326301.416,541,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:3,88.0,98.0,live
+1796326301.485,542,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:7,88.0,98.0,live
+1796326301.564,543,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:2,88.0,98.0,live
+1796326301.697,544,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:6,88.0,98.0,live
+1796326301.773,545,output,1,crater,crater,0,1.0000,0.9373,0.0627,1.0000,0.9373,0,crater,1,1,crater:4,88.0,98.0,live
+1796326301.833,546,output,1,crater,crater,0,1.0000,0.9961,0.0039,1.0000,0.9961,0,crater,1,1,crater:0,88.0,98.0,live
+1796326301.903,547,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:1,88.0,98.0,live
+1796326302.043,548,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:5,88.0,98.0,live
+1796326302.112,549,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:3,88.0,98.0,live
+1796326302.181,550,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:4,88.0,98.0,live
+1796326302.323,551,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:1,88.0,98.0,live
+1796326302.391,552,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:6,88.0,98.0,live
+1796326302.471,553,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:3,88.0,98.0,live
+1796326302.530,554,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:6,88.0,98.0,live
+1796326302.670,555,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:0,88.0,98.0,live
+1796326302.749,556,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:3,88.0,98.0,live
+1796326302.809,557,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:3,88.0,98.0,live
+1796326302.878,558,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:6,88.0,98.0,live
+1796326303.018,559,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:1,88.0,98.0,live
+1796326303.087,560,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:6,88.0,98.0,live
+1796326303.167,561,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:2,88.0,98.0,live
+1796326303.296,562,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:0,88.0,98.0,live
+1796326303.366,563,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:0,88.0,98.0,live
+1796326303.445,564,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:0,88.0,98.0,live
+1796326303.575,565,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:0,88.0,98.0,live
+1796326303.645,566,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:2,88.0,98.0,live
+1796326303.724,567,output,1,crater,crater,0,1.0000,0.9373,0.0627,1.0000,0.9373,0,crater,1,1,crater:4,88.0,98.0,live
+1796326303.854,568,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:6,88.0,98.0,live
+1796326303.923,569,output,1,crater,crater,0,1.0000,0.4980,0.5020,1.0000,0.4980,0,crater,1,1,crater:7,88.0,98.0,live
+1796326303.993,570,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:7,88.0,98.0,live
+1796326304.063,571,output,1,crater,crater,0,1.0000,0.9961,0.0039,1.0000,0.9961,0,crater,1,1,crater:0,88.0,98.0,live
+1796326304.202,572,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:4,88.0,98.0,live
+1796326304.272,573,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:2,88.0,98.0,live
+1796326304.341,574,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:2,88.0,98.0,live
+1796326304.481,575,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:1,88.0,98.0,live
+1796326304.560,576,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:1,88.0,98.0,live
+1796326304.620,577,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:5,88.0,98.0,live
+1796326304.689,578,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:4,88.0,98.0,live
+1796326304.829,579,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:0,88.0,98.0,live
+1796326304.908,580,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:6,88.0,98.0,live
+1796326304.978,581,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:1,88.0,98.0,live
+1796326305.042,582,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:1,88.0,98.0,live
+1796326305.185,583,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:2,88.0,98.0,live
+1796326305.247,584,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:4,88.0,98.0,live
+1796326305.318,585,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:4,88.0,98.0,live
+1796326305.387,586,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:6,88.0,98.0,live
+1796326305.527,587,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:0,88.0,98.0,live
+1796326305.598,588,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:3,88.0,98.0,live
+1796326305.675,589,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:1,88.0,98.0,live
+1796326305.735,590,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:3,88.0,98.0,live
+1796326305.874,591,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:3,88.0,98.0,live
+1796326305.959,592,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:5,88.0,98.0,live
+1796326306.013,593,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:6,88.0,98.0,live
+1796326306.153,594,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:7,88.0,98.0,live
+1796326306.233,595,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:2,88.0,98.0,live
+1796326306.298,596,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:3,88.0,98.0,live
+1796326306.362,597,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:2,88.0,98.0,live
+1796326306.505,598,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:3,88.0,98.0,live
+1796326306.571,599,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,dark dune:6,88.0,98.0,live
+1796326306.653,600,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,swiss cheese:4,88.0,98.0,live
+1796326306.710,601,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:5,88.0,98.0,live
+1796326306.850,602,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,spider:1,88.0,98.0,live
+1796326306.932,603,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:0,88.0,98.0,live
+1796326306.996,604,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:5,88.0,98.0,live
+1796326307.128,605,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,slope streak:7,88.0,98.0,live
+1796326307.202,606,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:2,88.0,98.0,live
+1796326307.277,607,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,other:7,88.0,98.0,live
+1796326307.407,608,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:5,88.0,98.0,live
+1796326307.477,609,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,impact ejecta:0,88.0,98.0,live
+1796326307.556,610,output,1,crater,crater,0,1.0000,1.0000,0.0000,1.0000,1.0000,0,crater,1,1,bright dune:4,88.0,98.0,live
