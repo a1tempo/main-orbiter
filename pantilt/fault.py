@@ -121,6 +121,17 @@ class FaultInjector:
         self.label: int | None = None
         self.label_hint = label_hint
         self.set_label(label)
+        # The window's buttons change mode/bits from another thread than the one
+        # classifying: the lock keeps each frame's settings and counts together.
+        self._lock = threading.Lock()
+        self._reset()
+
+    def reset(self) -> None:
+        """Start the counts again (the label and the settings stay): the Reset button."""
+        with self._lock:
+            self._reset()
+
+    def _reset(self) -> None:
         self.started = time.monotonic()
         self.frames = 0
         self.changed = 0
@@ -134,6 +145,22 @@ class FaultInjector:
         self.last_flips: list[str] = []      # readable, e.g. "impact ejecta bit 7 (+0.50)"
         self.last_clean: np.ndarray | None = None
         self.last_faulty: np.ndarray | None = None
+
+    def set_fault(self, mode: str | None = None, bits: int | None = None) -> None:
+        """Change where the faults go and how many bits flip, while running.
+
+        The counts start again, so they never mix two settings; the log keeps
+        every frame, each row saying which setting it was made with.
+        """
+        mode = self.mode if mode is None else mode
+        bits = self.bits if bits is None else bits
+        if mode not in MODES:
+            raise ValueError(f"fault mode must be one of {', '.join(MODES)}")
+        if bits < 0:
+            raise ValueError("fault bits must be >= 0")
+        with self._lock:
+            self.mode, self.bits = mode, bits
+            self._reset()
 
     # -- the true label --------------------------------------------------------
     def set_label(self, name: str | None) -> None:
@@ -157,6 +184,10 @@ class FaultInjector:
     # -- injecting -----------------------------------------------------------------
     def classify(self, x: np.ndarray) -> np.ndarray:
         """Golden and faulty inference of the same frame; returns the faulty probabilities."""
+        with self._lock:
+            return self._classify(x)
+
+    def _classify(self, x: np.ndarray) -> np.ndarray:
         golden_q = self.clf.infer_raw(x)
         if self.mode == "input":
             xf, flips = flip_bits(x, self.bits, self.rng)
@@ -279,27 +310,53 @@ class FaultInjector:
                                  flips[:32], f"{100 * self.change_rate:.1f}%",
                                  f"{100 * self.agreement:.1f}%", f"{self.conf_change:+.1f}pt", acc_s)
 
+    def where_text(self) -> str:
+        """The setting in words a visitor can follow (fits the window's readout)."""
+        n = self.bits
+        if n == 0:
+            return "Faults OFF: both answers must always match"
+        s = "" if n == 1 else "s"
+        if self.mode == "output":
+            if n >= len(CLASS_NAMES) * 8:
+                return f"ALL {len(CLASS_NAMES) * 8} bits of the chip's answer flipped"
+            return f"{n} random bit{s} flipped in the chip's 8 scores"
+        return f"{n} random bit{s} flipped in the camera image"
+
+    def headline(self) -> tuple[str, str]:
+        """(text, colour) for the big line: did the fault change this frame's answer?"""
+        if not self.last:
+            return "Waiting for the first frame...", "#555555"
+        if self.last["changed"]:
+            return f"FAULT CHANGED THE ANSWER:  {self.last['golden']} -> {self.last['pred']}", "#c0392b"
+        return f"Same answer despite the fault:  {self.last['golden']}", "#1e8449"
+
     def text(self) -> str:
         """The --gui readout and the terminal screen: plain sentences, newest frame first."""
-        lines = [f"FAULT INJECTION  {self._setting()}", ""]
+        lines = ["FAULT INJECTION", f"  {self.where_text()}", ""]
         if self.last:
-            r, g, f = self.last, self.last_clean, self.last_faulty
+            g, f = self.last_clean, self.last_faulty
             gi, fi = int(np.argmax(g)), int(np.argmax(f))
-            verdict = "CHANGED by the fault" if r["changed"] else "same answer"
             lines += [
-                f"This frame    clean:  {CLASS_NAMES[gi]} {100 * g[gi]:.0f}%",
-                f"              faulty: {CLASS_NAMES[fi]} {100 * f[fi]:.0f}%   -> {verdict}",
-                f"              flipped: {', '.join(self.last_flips) or 'nothing (0 bits)'}",
+                "THIS FRAME (the red box)",
+                f"  Without faults:  {CLASS_NAMES[gi]:<14} {100 * g[gi]:3.0f}% sure",
+                f"  With faults:     {CLASS_NAMES[fi]:<14} {100 * f[fi]:3.0f}% sure",
+                f"  Bits flipped{f' (first 2 of {len(self.last_flips)})' if len(self.last_flips) > 2 else ''}:",
+                *[f"    {f}" for f in self.last_flips[:2]],
+                *(["    none"] if not self.last_flips else []),
                 "",
             ]
         lines += [
-            f"So far        {self.frames} frames, answer changed on {self.changed} ({_pct(self.changed, self.frames)})",
-            f"              agrees with the clean model {100 * self.agreement:.1f}% of the time",
-            f"              confidence in the clean answer: {self.conf_change:+.1f} pts on average",
-            f"              {CLASS_NAMES[self.target_i]} found or lost by a fault: {self.target_changed} frames",
-            self._accuracy_line(),
-            f"              label now: {self.label_name}",
+            f"SINCE THE LAST RESET ({self.frames} frames)",
+            f"  Answer changed by a fault:  {self.changed} frames ({_pct(self.changed, self.frames)})",
+            f"  {CLASS_NAMES[self.target_i].capitalize()} appeared or vanished:  {self.target_changed} frames",
         ]
+        acc = self.accuracy()
+        if acc:
+            c, f = acc
+            lines.append(f"  Right ({self.label_name}): {100 * c:.1f}% clean -> {100 * f:.1f}% faulty")
+        else:
+            lines.append(f"  Correct:  {self.label_hint}")
+        lines.append(f"  True label: {self.label_name}")
         return "\n".join(lines)
 
     def report(self) -> str:

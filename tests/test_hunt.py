@@ -509,7 +509,7 @@ def test_board_scan_gui_shows_the_scan_and_fault_stats(rig, monkeypatch):
     run = _scan(cfg, tmp, "gui", "--gui", "--fault", "output", "--fault-bits", "0")
     assert seen["title"] == "Fault injection: board scan"
     end = seen["texts"][-1]
-    assert "BOARD SCAN" in end and "photos saved: 1" in end
+    assert "BOARD SCAN" in end and "Crater photos:  1" in end
     assert "FAULT INJECTION" in end and "n/a in board-scan" in end
     assert [c for c in csv.DictReader((run / "candidates.csv").open()) if c["action"] == "saved"]
 

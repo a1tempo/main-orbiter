@@ -409,16 +409,23 @@ def run_hunt(args, cfg: Config, corners: list[Corner], crop: float, threshold: f
         pan, tilt = pt_ref["pt"].position if "pt" in pt_ref else (None, None)
         where = f"pan {pan:.1f}  tilt {tilt:.1f}" if pan is not None else ""
         lines = [
-            f"BOARD SCAN    stage: {d.get('stage', '-')}    pass {d.get('pass', '-')}",
-            f"              {where}",
-            f"              points of interest: {d.get('interest', 0)}    photos saved: {d.get('photos', 0)}",
+            "BOARD SCAN",
+            "  The camera walks the whole board, then goes back",
+            "  to every spot that looked like a crater and",
+            "  photographs the real ones.",
+            "",
+            f"  Now:            {d.get('stage', '-')}",
+            f"  Camera:         {where}",
+            f"  Spots to check: {d.get('interest', 0)}",
+            f"  Crater photos:  {d.get('photos', 0)}",
+            f"  Photo rule:     {s.target} {100 * threshold:.0f}%+ sure after re-aiming",
         ]
         if f"{s.target} %" in d:
             lines += [
                 "",
-                f"Model         {s.target}: {d[f'{s.target} %']:.0f}%    top: {d.get('top', '-')}"
-                f"    next: {d.get('#2', '-')}",
-                f"              ({d.get('scored', '')})",
+                "WHAT THE MODEL SEES NOW",
+                f"  {s.target}: {d[f'{s.target} %']:.0f}% sure",
+                f"  best guess: {d.get('top', '-')}    runner-up: {d.get('#2', '-')}",
             ]
         if injector:
             lines += ["", injector.text()]

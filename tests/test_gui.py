@@ -124,6 +124,14 @@ def _fake_tk(monkeypatch, frames=3):
         def create_line(self, *a, **k): pass
         def create_rectangle(self, *a, **k): pass
         def itemconfig(self, *a, **k): pass
+        def bind(self, *a, **k): pass
+        def coords(self, *a): pass
+        def tag_raise(self, *a): pass
+        def create_text(self, *a, **k): return 2
+        def columnconfigure(self, *a, **k): pass
+        def rowconfigure(self, *a, **k): pass
+        def winfo_screenwidth(self): return 1512
+        def winfo_screenheight(self): return 982
         def config(self, **k): shown.append(k.get("text", ""))
 
     class Tk(Widget):
@@ -175,3 +183,74 @@ def test_run_gui_reports_a_dead_classifier(monkeypatch, pt):
     with pytest.raises(RuntimeError, match="classifier died"):
         gui.run_gui(Config(), teach=False, crop=0.2, corners_file="x.json", pt=pt,
                     camera=GrabCamera(), on_tick=boom)
+
+
+def test_live_headline_names_what_the_model_sees(pt):
+    live = FakeLive()
+    words, colour = cli._live_headline(live)
+    assert words == "The model sees: CRATER  (83% sure)" and colour == "#1e8449"
+    text = cli._live_text(live, None)
+    assert text.startswith("WHAT THE MODEL SEES IN THE RED BOX") and "1. crater" in text
+
+
+def test_demo_steps_build_the_tested_commands():
+    from pantilt.demo import STEPS, full_command, step_args
+
+    assert len(STEPS) == 6
+    cmds = [step_args(i, "new", 0.2, "input", 64) for i in range(len(STEPS))]
+    parser = build_parser()
+    for c in cmds:
+        parser.parse_args(c)                              # every step is a valid command
+    assert cmds[0] == ["teach", "--crop", "0.2", "--gui"]
+    assert "--trace-edges" in cmds[1]
+    assert cmds[3][:2] == ["board-scan", "--crop"] and "models/mars_landmark_v3.hef" in cmds[3]
+    assert cmds[5][-5:] == ["--fault", "input", "--fault-bits", "64", "--gui"]
+    assert "models/mars_landmark.hef" in step_args(2, "old", 0.2, "output", 1)
+    full = full_command(cmds[2], "my.toml")
+    assert full[1:5] == ["-m", "pantilt", "--config", "my.toml"] and full[5] == "live"
+
+
+def test_demo_command_is_in_the_parser():
+    args = build_parser().parse_args(["demo"])
+    assert args.crop == 0.2 and args.func is cli._cmd_demo
+
+
+def test_picture_fills_the_window_and_keeps_its_shape(monkeypatch):
+    import types
+
+    coords = {}
+
+    class Canvas:
+        def __init__(self, *a, **k): self.n = 0
+        def grid(self, *a, **k): pass
+        def bind(self, *a, **k): pass
+        def create_image(self, *a, **k): return "img"
+        def create_line(self, *a, **k): self.n += 1; return f"line{self.n}"
+        def create_rectangle(self, *a, **k):
+            self.r = getattr(self, "r", 0) + 1
+            return "box" if self.r == 1 else "inset_bg"
+        def create_text(self, *a, **k): return "inset_text"
+        def coords(self, item, *xy): coords[item] = xy
+
+    class Root:
+        def columnconfigure(self, *a, **k): pass
+        def rowconfigure(self, *a, **k): pass
+        def winfo_screenwidth(self): return 1512
+        def winfo_screenheight(self): return 982
+
+    tk = types.SimpleNamespace(Canvas=Canvas, Label=lambda *a, **k: types.SimpleNamespace(grid=lambda **k: None))
+    pic = gui.Picture(tk, Root(), Config(), crop=0.2)
+    assert pic.w <= 1512 - gui.SIDE_PX and abs(pic.size[0] - pic.w) <= 1
+
+    pic._resized(types.SimpleNamespace(width=1800, height=700))   # maximised, wide and short
+    w, h, ox, oy = pic.size
+    assert h == 700 and w == round(700 * 1280 / 720) and oy == 0 and ox == (1800 - w) // 2
+    x0, y0, x1, y1 = coords["box"]
+    assert abs((x0 + x1) / 2 - 900) < 1 and abs((y1 - y0) - 0.2 * 700) < 1   # box stays centred, crop x height
+
+    assert pic.inset_px == 224                                     # the model's input, full size
+    assert coords["inset_text"][1] < oy + h                         # inset label inside the picture
+
+    pic._resized(types.SimpleNamespace(width=500, height=900))    # narrow window
+    w, h, ox, oy = pic.size
+    assert w == 500 and ox == 0 and oy == (900 - h) // 2

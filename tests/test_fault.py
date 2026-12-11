@@ -120,9 +120,10 @@ def test_status_and_text_for_the_screens():
     assert st["fault"] == "output x1" and st["golden"] == "crater" and "faulty" in st
     assert st["agree %"] == 100 and st["label"] == "none"
     t = inj.text()
-    assert "This frame    clean:  crater 90%" in t and "flipped:" in t and "same answer" in t
-    assert "1 random bit per frame in the chip output, seed 0" in t
+    assert "FAULT INJECTION" in t and "Without faults:  crater" in t and "90% sure" in t
+    assert "Bits flipped:" in t and "1 random bit flipped in the chip's 8 scores" in t
     assert "no label set - press L" in t
+    assert inj.headline() == ("Same answer despite the fault:  crater", "#1e8449")
 
 
 def test_bad_settings_are_refused():
@@ -331,6 +332,14 @@ def _fake_tk(monkeypatch, frames=4, fail=False):
         def create_line(self, *a, **k): pass
         def create_rectangle(self, *a, **k): pass
         def itemconfig(self, *a, **k): pass
+        def bind(self, *a, **k): pass
+        def coords(self, *a): pass
+        def tag_raise(self, *a): pass
+        def create_text(self, *a, **k): return 2
+        def columnconfigure(self, *a, **k): pass
+        def rowconfigure(self, *a, **k): pass
+        def winfo_screenwidth(self): return 1512
+        def winfo_screenheight(self): return 982
         def config(self, **k): shown.append(k.get("text", ""))
 
     class Tk(Widget):
@@ -445,3 +454,55 @@ def test_fi_scan_gui_runs_the_scan_behind_the_window(monkeypatch, tmp_path, caps
     assert seen["title"] == "Fault injection scan" and seen["actions"] == ["Next label"]
     assert "SCANNING  pose done" in seen["text"] and "FAULT INJECTION" in seen["text"]
     assert "labelled frames: clean 100.0%" in capsys.readouterr().out
+
+
+# -- changing the faults while running (the fi window's buttons) ------------------------
+def test_set_fault_switches_mode_and_bits_and_restarts_the_counts():
+    rows = []
+    inj = FaultInjector(FakeRaw(), "output", 8, seed=0, log=rows.append, label="crater")
+    run(inj, 200)
+    assert inj.frames == 200 and inj.changed > 0
+    inj.set_fault(mode="input", bits=2)
+    assert (inj.mode, inj.bits, inj.frames, inj.changed) == ("input", 2, 0, 0)
+    assert inj.label_name == "crater"                      # the label survives a change
+    run(inj, 3)
+    assert [r["mode"] for r in rows[-3:]] == ["input"] * 3 and rows[-1]["bits"] == 2
+    inj.set_fault(bits=0)
+    run(inj, 20)
+    assert inj.mode == "input" and inj.changed == 0          # 0 bits = faults off
+    inj.reset()
+    assert inj.frames == 0 and inj.bits == 0
+    with pytest.raises(ValueError):
+        inj.set_fault(mode="weights")
+    with pytest.raises(ValueError):
+        inj.set_fault(bits=-1)
+
+
+def test_where_text_says_what_is_being_hit_in_plain_words():
+    assert "Faults OFF" in FaultInjector(FakeRaw(), "output", 0).where_text()
+    assert "camera image" in FaultInjector(FakeRaw(), "input", 4).where_text()
+    assert "ALL 64 bits" in FaultInjector(FakeRaw(), "output", 512).where_text()
+
+
+def test_headline_turns_red_when_a_fault_changes_the_answer():
+    inj = FaultInjector(FakeRaw(), "output", 0)
+    assert "Waiting" in inj.headline()[0]
+    inj.set_fault(bits=64)                                   # every output bit: always wrong
+    inj.classify(frame())
+    words, colour = inj.headline()
+    assert words.startswith("FAULT CHANGED THE ANSWER") and colour == "#c0392b"
+
+
+def test_fault_window_buttons_drive_the_injector():
+    inj = FaultInjector(FakeRaw(), "output", 1)
+    rows = cli._fault_controls(inj)
+    assert [title for title, _ in rows][0] == "Where the faults go"
+    buttons = {label: (keys, act, on) for _, items in rows for label, keys, act, on in items}
+    assert buttons["Chip's answer"][2]() and not buttons["Camera image"][2]()
+    buttons["Camera image"][1]()
+    assert inj.mode == "input" and buttons["Camera image"][2]()
+    buttons["64"][1]()
+    assert inj.bits == 64 and buttons["64"][2]() and not buttons["1"][2]()
+    assert buttons["0"][0] == "0" and buttons["512"][0] == "5"
+    keys = [k for _, items in rows for _, k, _, _ in items]
+    assert len(keys) == len(set(keys))                       # no two buttons share a key

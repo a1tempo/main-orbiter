@@ -488,11 +488,45 @@ def _live_text(live, url) -> str:
     """The classification part of the --gui readout (the terminal screen shows the same)."""
     p = live.latest
     return "\n".join([
-        f"class = {p.label}  {p.confidence * 100:5.1f}%",
-        *[f"   {n:<14} {v * 100:5.1f}%" for n, v in p.top3[1:]],
-        f"fps   = {p.fps:5.1f}   hailo = {p.infer_ms:4.1f} ms",
-        f"view: {url}" if url else "",
+        "WHAT THE MODEL SEES IN THE RED BOX",
+        f"  1. {p.label:<14} {p.confidence * 100:5.1f}%",
+        *[f"  {i}. {n:<14} {v * 100:5.1f}%" for i, (n, v) in enumerate(p.top3[1:], start=2)],
+        "",
+        f"  Speed: {p.fps:.0f} frames/s, chip time {p.infer_ms:.1f} ms",
+        f"  Browser view: {url}" if url else "",
     ])
+
+
+def _live_headline(live, target: str = "crater"):
+    """(text, colour) for the big line of the plain live window."""
+    p = live.latest
+    if not p.top3:
+        return "Starting the camera...", "#555555"
+    colour = "#1e8449" if p.label == target else "#2c3e50"
+    return f"The model sees: {p.label.upper()}  ({p.confidence * 100:.0f}% sure)", colour
+
+
+BIT_CHOICES = ((0, "0"), (1, "1"), (2, "2"), (4, "4"), (8, "8"), (64, "6"), (512, "5"))
+
+
+def _fault_controls(injector):
+    """Button rows for `fi --gui`: where the faults go, how many bits, and the counts."""
+    return [
+        ("Where the faults go", [
+            ("Camera image", "i", lambda: injector.set_fault(mode="input"),
+             lambda: injector.mode == "input"),
+            ("Chip's answer", "o", lambda: injector.set_fault(mode="output"),
+             lambda: injector.mode == "output"),
+        ]),
+        ("Bits flipped per frame (0 = faults off)", [
+            (str(n), key, lambda n=n: injector.set_fault(bits=n), lambda n=n: injector.bits == n)
+            for n, key in BIT_CHOICES
+        ]),
+        ("Counts", [
+            ("Reset counts", "x", injector.reset, lambda: False),
+            ("Next true label", "l", injector.cycle_label, lambda: False),
+        ]),
+    ]
 
 
 def _live_gui(args, cfg, pt, camera, live, record, every, crop, injector=None):
@@ -511,8 +545,10 @@ def _live_gui(args, cfg, pt, camera, live, record, every, crop, injector=None):
     run_gui(cfg, teach=False, crop=crop, corners_file=cfg.sweep.corners_file, step=args.step,
             pt=pt, camera=camera, on_tick=on_tick,
             extra=(lambda: injector.text()) if injector else (lambda: _live_text(live, camera.url)),
-            extra_actions=[("Next label", "l", injector.cycle_label)] if injector else None,
-            title="Fault injection" if injector else "Live landmark classification")
+            headline=injector.headline if injector else (lambda: _live_headline(live, cfg.sweep.target)),
+            controls=_fault_controls(injector) if injector else None,
+            title="Fault injection: clean vs faulty, side by side" if injector
+            else "Live crater classification on the Hailo-8")
 
 
 def _live_keys(args, cfg, pt, live, record, every, url, injector=None):
@@ -587,6 +623,12 @@ def _live_keys(args, cfg, pt, live, record, every, url, injector=None):
                 break
 
     curses.wrapper(loop)
+
+
+def _cmd_demo(args, cfg) -> int:
+    from .demo import cmd_demo
+
+    return cmd_demo(args, cfg)
 
 
 # -- entry point -------------------------------------------------------------
@@ -676,6 +718,10 @@ def build_parser() -> argparse.ArgumentParser:
     bs.add_argument("--no-preview", action="store_true", help="don't serve the browser live view")
     bs.add_argument("--port", type=int, help="live view port (default: preview_port)")
     bs.set_defaults(func=cmd_board_scan)
+
+    dm = sub.add_parser("demo", help="one window that runs the whole demo, step by step")
+    dm.add_argument("--crop", type=float, default=0.2, help="fraction of the frame to classify (default 0.2)")
+    dm.set_defaults(func=_cmd_demo)
 
     cl = sub.add_parser("clean", help="delete saved photos from data/runs (asks first)")
     which = cl.add_mutually_exclusive_group()
